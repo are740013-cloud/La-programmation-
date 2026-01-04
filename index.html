@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction à la Programmation</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset global */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0d0d0d; /* Noir */
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #3b3aff;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 2rem;
+        }
+
+        /* Navigation améliorée */
+        nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .nav-item {
+            width: 90%;
+            margin: 8px 0;
+            padding: 15px 10px;
+            text-align: center;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        /* Couleurs personnalisées pour chaque bouton */
+        .nav-definition { background-color: #6a0dad; } /* Violet */
+        .nav-origine { background-color: #1e90ff; } /* Bleu */
+        .nav-domaines { background-color: #ff6347; } /* Rouge */
+        .nav-utilisation { background-color: #20b2aa; } /* Turquoise */
+        .nav-langages { background-color: #ffa500; } /* Orange */
+
+        .nav-item:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        section h2 {
+            color: #3b3aff;
+            margin-bottom: 15px;
+            font-family: 'Source Code Pro', monospace;
+            font-size: 1.5rem;
+        }
+
+        section p {
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        /* Footer "Made by" avec images et noms */
+        footer {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-title {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .footer-images {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .footer-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-item img {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 2px solid #3b3aff;
+        }
+
+        .footer-name {
+            margin-top: 8px;
+            font-size: 0.9rem;
+            color: #e0e0e0;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 400px) {
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            .nav-item {
+                font-size: 0.95rem;
+                padding: 12px 8px;
+            }
+
+            section h2 {
+                font-size: 1.3rem;
+            }
+
+            main {
+                padding: 0 10px;
+            }
+
+            .footer-item img {
+                width: 60px;
+                height: 60px;
+            }
+
+            .footer-name {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Introduction à la Programmation</h1>
+    </header>
+
+    <nav>
+        <div class="nav-item nav-definition" onclick="document.getElementById('definition').scrollIntoView({behavior:'smooth'})">Définition</div>
+        <div class="nav-item nav-origine" onclick="document.getElementById('origine').scrollIntoView({behavior:'smooth'})">Origine</div>
+        <div class="nav-item nav-domaines" onclick="document.getElementById('domaines').scrollIntoView({behavior:'smooth'})">Domaines</div>
+        <div class="nav-item nav-utilisation" onclick="document.getElementById('utilisation').scrollIntoView({behavior:'smooth'})">Utilisation</div>
+        <div class="nav-item nav-langages" onclick="document.getElementById('langages').scrollIntoView({behavior:'smooth'})">Langages</div>
+    </nav>
+
+    <main>
+        <!-- Définition -->
+        <section id="definition">
+            <h2>Définition de la Programmation</h2>
+            <p>La programmation est l’art de créer des instructions que les ordinateurs peuvent comprendre et exécuter. Elle transforme des idées en logiciels et applications fonctionnelles.</p>
+            <p>Grâce à la programmation, on peut :</p>
+            <ul>
+                <li>Automatiser des tâches répétitives</li>
+                <li>Créer des jeux et applications mobiles</li>
+                <li>Analyser de grandes quantités de données</li>
+                <li>Construire des sites web interactifs</li>
+                <li>Développer l'intelligence artificielle et la robotique</li>
+            </ul>
+        </section>
+
+        <!-- Origine -->
+        <section id="origine">
+            <h2>Origine de la Programmation</h2>
+            <p>La programmation a commencé dans les années 1940 avec les premiers ordinateurs. Les pionniers tels qu’Ada Lovelace et Alan Turing ont développé les bases de la programmation moderne.</p>
+            <ul>
+                <li>Ada Lovelace : première programmeuse de l’histoire</li>
+                <li>Alan Turing : théorie des machines et algorithmes</li>
+                <li>Années 1950 : création de Fortran et COBOL pour applications scientifiques et business</li>
+            </ul>
+        </section>
+
+        <!-- Domaines -->
+        <section id="domaines">
+            <h2>Domaines d’Utilisation</h2>
+            <ul>
+                <li><b>Développement de logiciels</b> : applications pour ordinateur ou mobile</li>
+                <li><b>Intelligence artificielle</b> : machine learning, reconnaissance vocale et image</li>
+                <li><b>Jeux vidéo</b> : de simples jeux 2D aux mondes 3D complexes</li>
+                <li><b>Sites web et applications mobiles</b> : du blog personnel aux grandes plateformes</li>
+                <li><b>Robotique et automatisation</b> : usines intelligentes et robots domestiques</li>
+                <li><b>Analyse de données</b> : statistiques, Big Data et prédictions</li>
+            </ul>
+        </section>
+
+        <!-- Utilisation -->
+        <section id="utilisation">
+            <h2>Comment Utiliser la Programmation</h2>
+            <ul>
+                <li>Choisir un langage adapté à votre projet (Python, Java, JavaScript...)</li>
+                <li>Apprendre les bases : variables, boucles, conditions, fonctions</li>
+                <li>Écrire des programmes et tester le code</li>
+                <li>Utiliser des outils comme les IDE (Visual Studio, PyCharm), compilateurs ou interpréteurs</li>
+                <li>Participer à des projets pour apprendre par la pratique</li>
+            </ul>
+        </section>
+
+        <!-- Langages -->
+        <section id="langages">
+            <h2>Les Langages de Programmation Populaires</h2>
+            <ul>
+                <li><b>Python</b> : facile à apprendre, utilisé pour IA, data science, scripts</li>
+                <li><b>JavaScript</b> : développement web, front-end et back-end</li>
+                <li><b>Java</b> : applications mobiles Android, logiciels complexes</li>
+                <li><b>C/C++</b> : logiciels performants, systèmes, jeux vidéo</li>
+                <li><b>Ruby</b> : applications web et scripts simples</li>
+                <li><b>PHP</b> : sites web dynamiques et back-end</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer avec images et noms -->
+    <footer>
+        <div class="footer-title">Made by :</div>
+        <div class="footer-images">
+            <div class="footer-item">
+                <img src="gh.webp" alt="Image 1">
+                <div class="footer-name">Houssem</div>
+            </div>
+            <div class="footer-item">
+                <img src="kj.jpg" alt="Image 2">
+                <div class="footer-name">Mouad</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
